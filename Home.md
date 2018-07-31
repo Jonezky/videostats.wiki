@@ -4,6 +4,7 @@ The first prototype was made using Javascript, but currently the app is being re
 
 Current state:
 - Just the bare minimum of functions available
+- Looks like crap.
 
 TODO:
 - Proper layout
